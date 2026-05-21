@@ -1,0 +1,312 @@
+/* --- 1. GLOBAL SETUP --- */
+/* Resetting default browser margins/padding ensures cross-browser design consistency. */
+* { 
+    margin: 0; /* Strips custom browser spacing margins so calculations start from zero */
+    padding: 0; /* Clears inner padding browser variations uniformly */
+    box-sizing: border-box; /* Includes padding and borders in total width size math to stop elements breaking rows */
+}
+
+html { 
+    scroll-behavior: smooth; /* Uses browser graphics handling to roll down smoothly between sections instead of snapping abruptly */
+} 
+
+body { 
+    font-family: 'Outfit', sans-serif; /* Clean geometric font face applied across standard reading texts */
+    color: #fff; /* White letters chosen to contrast beautifully on dark background structures */
+    background-color: #0a0a0a; /* Deep black creates a 'premium' luxury aesthetic */
+    overflow-x: hidden; /* Prevents horizontal scrollbars on smaller viewports */
+}
+
+h1, h2, h3, h4 { 
+    font-family: 'Playfair Display', serif; /* Serif adds a high-end, editorial feel */
+    letter-spacing: -0.5px; /* Squeezes letters closer together to give titles an expert graphic design vibe */
+    text-transform: uppercase; /* Automatically forces capitalized titles to stay sleek and unified */
+}
+
+/* --- 2. NAVIGATION --- */
+.navbar { 
+    position: fixed; /* Pinches navigation to the top of screen so it tracks along with users while they scroll */
+    top: 0; /* Aligns navbar strictly against the ceiling edge of viewports */
+    width: 100%; /* Spans nav across full screen widths seamlessly */
+    padding: 20px 10%; /* Creates top/bottom breathing space, aligning side items exactly with grid grids */
+    display: flex; /* Uses flexible row direction sizing to space layout contents on opposite poles */
+    justify-content: space-between; /* Spreads brand logo text away from main list elements uniformly */
+    align-items: center; /* Vertically balances inner items perfectly along a central shared axis */
+    z-index: 1000; /* Forces nav layers to always float safely above running page elements */
+    background: rgba(0, 0, 0, 0.8); /* Semi-transparent charcoal finish lets running colors slip behind view ports */
+    backdrop-filter: blur(15px); /* Backdrop blur adds depth */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Drops an ultra-fine divider line underneath navigation zones */
+}
+
+.logo { 
+    font-weight: 900; /* Ultra chunky thickness weight to emphasize our primary corporate brand mark */
+    letter-spacing: 2px; /* Pulls letters apart slightly for modern logo styling look */
+}
+
+.logo span { 
+    color: #00d4ff; /* Splashes custom electric neon cyan color onto the trailing logo period element */
+}
+
+.nav-links { 
+    list-style: none; /* Discards old standard dot points from our clean list layout block elements */
+    display: flex; /* Spreads list links out horizontally across rows instead of stacking down columns */
+    gap: 30px; /* Separates individual navigation anchor points cleanly by exactly 30px */
+}
+
+.nav-links a { 
+    text-decoration: none; /* Discards traditional underlying style streaks from clean navigation layouts */
+    color: #fff; /* Matches link states seamlessly with text environments */
+    font-size: 0.75rem; /* Shrinks links down small for clean minimalistic appearance styles */
+    letter-spacing: 2px; /* Enhances reading legibility on all uppercase text strings */
+    transition: 0.3s; /* Smoothly eases hover color alterations across short duration windows */
+}
+
+.nav-links a:hover { 
+    color: #00d4ff; /* Shifts link colors into cyan when hovered to demonstrate interactive layout states */
+}
+
+/* --- 3. HERO SECTION --- */
+.hero { 
+    height: 100vh; /* Demands full height visibility windows to capture audience focus immediately upon launch */
+    width: 100%; /* Captures complete screen width stretches */
+    display: flex; /* Permits easy center alignment of inner main text content stacks */
+    align-items: center; /* Pulls internal text objects directly to the precise geometric middle of the row axis */
+    justify-content: center; /* Drives content items centrally across structural row setups */
+    text-align: center; /* Guarantees balanced inline typography configurations */
+    /* Overlay gradient improves text readability against the background image */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/manali.image.webp');
+    background-size: cover; /* Instructs image layers to perfectly match background proportions without distortion */
+    background-position: center; /* Positions image focus centrally inside the available viewport frame */
+    background-repeat: no-repeat; /* Prevents tiled repetitions if view fields shift out drastically */
+}
+
+.main-heading { 
+    font-size: clamp(2.5rem, 8vw, 5rem); /* Clamp handles font scaling */
+    margin-bottom: 20px; /* Drives content chunks apart cleanly below heading boxes */
+}
+
+.tagline { 
+    color: #00d4ff; /* Paints brand accent shade over foundational descriptive tagline rows */
+    letter-spacing: 6px; /* Spreads words widely to declare premium technical architectural branding looks */
+    text-transform: uppercase; /* Enforces clean styling formats uniformly across devices */
+    margin-bottom: 15px; /* Buffers separating gaps above primary heading lines */
+}
+
+/* --- 4. EXPLORE GRID --- */
+.dest-container { 
+    padding: 80px 10%; /* Sets deep padding buffers to insulate look frames beautifully from edge lines */
+}
+
+.dest-grid { 
+    display: grid; /* Drops traditional layout rules for cutting-edge mathematical grid formatting frameworks */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Automatically arrangements cards into single or multi column states on mobile and desktop layout configurations */
+    gap: 30px; /* Sets even spacing gaps across columns and rows within our display grid mesh */
+}
+
+.dest-card { 
+    position: relative; /* Acts as coordinates baseline anchor for absolute content layers underneath */
+    height: 400px; /* Strict tall layout boundary blocks to ensure beautiful portrait style presentation ratios */
+    border-radius: 15px; /* Shapes smooth sleek curved edges for luxurious contemporary look */
+    overflow: hidden; /* Clips out graphic corners cleanly to ensure cards track underlying rounded boundaries */
+    cursor: pointer; /* Modifies cursor icon states to indicate clickable travel card profiles */
+    border: 1px solid #222; /* Creates subtle borders framing out graphic objects within dark interfaces */
+}
+
+.dest-card img { 
+    width: 100%; /* Assures pictures adapt completely to filling card layout boxes */
+    height: 100%; /* Locks absolute card block heights tightly inside container setups */
+    object-fit: cover; /* Commands image scalers to balance filling areas without flattening picture dimensions */
+    transition: 0.7s; /* Sets lengthy silky slow transition speeds for high quality zooming movements */
+}
+
+.dest-card:hover img { 
+    transform: scale(1.08); /* Subtle scaling interaction for visual feedback */
+}
+
+.dest-meta { 
+    position: absolute; /* Frees meta sheet from standard document stacks to lock layout tightly on top of graphics */
+    bottom: 0; /* Pins descriptive text grids flush against the absolute base lines of the card bounds */
+    width: 100%; /* Drives text bars completely from side to side inside parent frames */
+    padding: 30px; /* Drops comfortable layout offsets around textual graphic labels */
+    background: linear-gradient(transparent, rgba(0,0,0,0.95)); /* Fades to background to ground the text */
+}
+
+.overlay-content { 
+    max-height: 0; /* Initializes dropdown panels at zero space heights so they start completely invisible */
+    opacity: 0; /* Completely conceals underlying descriptions initially to avoid visual cluttering */
+    overflow: hidden; /* Shields text strings from trailing outside bounds prior to expansion triggers */
+    transition: 0.5s ease; /* Provides elastic smooth slide animations across interactive states */
+}
+
+.dest-card:hover .overlay-content { 
+    max-height: 200px; /* Unlocks explicit pixel spaces to drop out metadata cleanly on pointer activations */
+    opacity: 1; /* Animates hidden textual descriptions fully into bright visibility ranges */
+    margin-top: 10px; /* Separates dynamic dropdown lists safely below core target headlines */
+}
+
+/* --- 5. BUTTONS --- */
+.btn-solid {
+    width: 100%; /* Commands full button distribution mappings across parent column bounds */
+    padding: 14px; /* Insulates input touch areas deeply to optimize tapping ergonomics on mobile touchpads */
+    background: #00d4ff; /* Injects bright branded neon colors onto interactive triggers */
+    color: #000; /* High contrast ink text dropped inside glowing background plates */
+    border: none; /* Strips standard browser button frames cleanly from visual styles */
+    font-weight: 900; /* Heavy graphic text styling to announce focal transaction links */
+    cursor: pointer; /* Signals link activations to end users clearly upon hover states */
+    border-radius: 5px; /* Shapes structural button points with soft premium alignments */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); /* Custom easing for a 'premium' feel */
+    text-transform: uppercase; /* Uniform uppercase enforcement tracking core branding rule sets */
+}
+
+.btn-solid:hover { 
+    background: #fff; /* Swaps background fields completely clean into bright white upon pointer contact */
+    transform: translateY(-5px); /* Glides buttons vertically upward across screens to create 3D altitude interactions */
+    box-shadow: 0 10px 20px rgba(0, 212, 255, 0.3); /* Fires deep neon glowing drop-shadow halos around focused states */
+}
+
+/* --- 6. FOOTER --- */
+.footer-container {
+    background-color: #050505; /* Charcoal ink finish to ground total layouts down softly */
+    padding: 60px 10%; /* Wide layout insulating offsets tracking internal core layout metrics */
+    display: flex; /* Powers flexible formatting setups across block modules */
+    justify-content: space-between; /* Spreads form interfaces cleanly away from navigation column boards */
+    align-items: flex-start; /* Aligns content blocks uniformly at top horizontal points */
+    flex-wrap: wrap; /* Permits safe row wrapping on tight viewport screens so items don't break */
+    gap: 40px; /* Controls general layout spacing during multi column collapse phases */
+    font-family: sans-serif; /* Standard universal system readability fonts */
+}
+
+/* --- The Booking Box (Bigger & Perfected) --- */
+.booking-concierge {
+    background: #111111; /* Elevates form cards above standard dark background floors via charcoal shifts */
+    border: 1px solid #222222; /* Fine structural panel framing lines matching premium app interfaces */
+    border-radius: 12px; /* Smooth elegant container corner shaping layout rules */
+    padding: 35px; /* Deep internal padding blocks giving forms rich spacious weight layouts */
+    max-width: 480px; /* Gives the box a dominant, solid feel */
+    width: 100%; /* Flexes fluidly across smaller device widths to guarantee mobile responsive safety profile metrics */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Drops deep rich atmospheric shadow masks beneath forms cards */
+}
+
+.booking-concierge h2 {
+    color: #fff; /* High value text visibility colors */
+    font-size: 1.6rem; /* Scaled up clear module headline title entries */
+    letter-spacing: 2px; /* Slight tracking modifications for geometric layout aesthetics */
+    margin-bottom: 5px; /* Pulls form taglines snuggly beneath main header titles */
+    font-weight: 700; /* Bold typography presentation layouts */
+}
+
+.booking-concierge p {
+    color: #888; /* Dimmed secondary description lines to create visual text hierarchy */
+    font-size: 0.95rem; /* Standard comfortable form call labels */
+    margin-bottom: 25px; /* Drives deep spacing breaks to separate headings cleanly from interactive inputs */
+}
+
+/* --- Form Field Formatting --- */
+.booking-form {
+    display: flex; /* Activates vertical flex architectures inside form tags */
+    flex-direction: column; /* Orders inner fields in nice clean vertical column stacks */
+    gap: 15px; /* Comfortable spacing between rows */
+}
+
+.booking-select, .booking-input {
+    width: 100%; /* Commands fields to span flush across the complete length of cards */
+    padding: 14px 16px; /* Deep interactive touching pads matching premium design models */
+    background-color: #1a1a1a; /* Dark sleek fields keeping interface tones perfectly integrated */
+    border: 1px solid #333; /* Fine outline markers declaring active typing bounds clear to users */
+    border-radius: 6px; /* Soft corner shapes tracking contemporary application styling standards */
+    color: #fff; /* Assures inputted customer values read back cleanly in white colors */
+    font-size: 0.95rem; /* Standard clear font layouts */
+    outline: none; /* Discards standard thick blue browser focus indicators entirely */
+    box-sizing: border-box; /* Secures structural bounding calculations strictly inside width limits */
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* Ultra slick custom focus feedback velocity maps */
+}
+
+.booking-select {
+    cursor: pointer; /* Signals interactive list capacities clearly via pointer updates */
+    appearance: none; /* Select element appearance reset */
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23888'><path d='M0 4l6 6 6-6z'/></svg>");
+    background-repeat: no-repeat; /* Protects vector arrows from duplicate rendering distortions inside input lanes */
+    background-position: right 16px center; /* Aligns arrow markers precisely at comfortable right margins */
+}
+
+/* Focus States: Smooth Neon Cyan Glow */
+.booking-select:focus, .booking-input:focus {
+    border-color: #00e5ff; /* Instantly flashes focus borders into bright electric cyan themes */
+    background-color: #1f1f1f; /* Lightens field interiors slightly to confirm targeted typing placements */
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.2); /* Casts soft ambient halo glows around active interactive elements */
+}
+
+/* --- Interactive Submit Button --- */
+.booking-submit-btn {
+    width: 100%; /* Stretches submit buttons completely across form cards */
+    padding: 15px; /* Generous vertical depth dimensions ensuring high touch success targets */
+    background-color: #00e5ff; /* Primary branded energetic call to action background plate */
+    color: #000; /* Dark high contrast layout font print inside neon active plates */
+    border: none; /* Drops generic browser frame edges completely */
+    border-radius: 6px; /* Smooth visual alignment uniformity matching input fields */
+    font-weight: 700; /* Clear thick typography setting emphasizing operational goals */
+    font-size: 1rem; /* Prominent action button scales */
+    letter-spacing: 1px; /* Subtle tracking adjustments for modern clean print designs */
+    cursor: pointer; /* Switches pointer states to authorize operations upon contact lines */
+    transition: all 0.3s ease; /* Fluid color and transformation processing timers */
+    margin-top: 5px; /* Adds extra vertical safety margins above final transaction triggers */
+}
+
+.booking-submit-btn:hover {
+    background-color: #ffffff; /* Swaps background clean to paper white upon interaction tracking targets */
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.6); /* Casts intense brilliant cyan aura glows to amplify action responses */
+    transform: translateY(-2px); /* Lifts buttons upward smoothly to create modern luxury reactive depth feelings */
+}
+
+.booking-submit-btn:active {
+    transform: translateY(1px); /* Compresses buttons down slightly when clicked to simulate genuine mechanical responses */
+}
+
+/* --- Links Columns Stylings --- */
+.links-container {
+    display: flex; /* Horizontal alignment mapping across footer navigation lists */
+    gap: 60px; /* Massive wide layout gaps separating column categories from crowding */
+}
+
+.link-group h4 {
+    color: #fff; /* High visibility column index headers */
+    font-size: 0.9rem; /* Minimalist sizing matching clean corporate architectures */
+    letter-spacing: 2px; /* Broad tracking configurations for specialized technical styling outputs */
+    margin-bottom: 20px; /* Deep spacing offsets pushing list elements down safely */
+}
+
+.link-group ul {
+    list-style: none; /* Drops standard listing markers completely out of link columns */
+    padding: 0; /* Confirms layout resets are perfectly integrated */
+    margin: 0; /* Confirms zero boundary drift paths */
+}
+
+.link-group ul li {
+    margin-bottom: 12px; /* Comfortable scanning spaces between individual index text link elements */
+}
+
+.footer-link {
+    color: #777; /* Muted stone grey text colors hiding links softly until hovered */
+    text-decoration: none; /* Drops ugly classic blue underline styles from structural link lists */
+    font-size: 0.9rem; /* Readable layout sizes matching clean utility rules */
+    transition: color 0.2s ease; /* Fast reactive interaction feedback timers */
+}
+
+.footer-link:hover {
+    color: #00e5ff; /* Matches the cyan design accent */
+}
+
+/* --- Footer Bottom Line --- */
+.footer-bottom {
+    background-color: #020202; /* Midnight void finish block framing the ultimate end of page streams */
+    padding: 20px 10%; /* Balanced landscape boundaries matching master presentation grids */
+    border-top: 1px solid #111; /* Ultra subtle linear edge marking page structural conclusions */
+    text-align: left; /* Anchors corporate legal texts securely on western margins */
+}
+
+.footer-bottom p {
+    color: #555; /* Dark charcoal tone rendering legal texts quietly into backgrounds */
+    font-size: 0.8rem; /* Fine sub-text size treatments */
+    margin: 0; /* Clears floating layout drifts completely */
+}
+/* this is the end of the file. Do not suggest code that has been deleted. */
